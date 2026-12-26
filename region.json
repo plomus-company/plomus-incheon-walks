@@ -1,0 +1,49 @@
+{
+  "slug": "incheon",
+  "name": "인천",
+  "en": "INCHEON",
+  "tag": "물길과 붉은 등불을 따라 걷는 항구 도시",
+  "places": [
+    {
+      "name": "송도 센트럴파크",
+      "en": "Songdo Central Park",
+      "theme": "river",
+      "model": "skyline",
+      "time": "morning",
+      "item": "물결 엽서",
+      "fact": "높은 빌딩들이 거꾸로 비치는 공원 수로에는 바다에서 끌어온 물이 흘러요.",
+      "question": "송도 센트럴파크 수로를 채운 물은 어디에서 왔을까요?",
+      "answers": ["계곡", "바다", "온천"],
+      "correct": 1
+    },
+    {
+      "name": "인천 차이나타운",
+      "en": "Incheon Chinatown",
+      "theme": "city",
+      "model": "market",
+      "time": "dusk",
+      "item": "붉은 등롱",
+      "fact": "차이나타운 골목에 있는 옛 중국 음식점 공화춘 건물은 지금 짜장면박물관이에요.",
+      "question": "옛 공화춘 건물에서 역사를 만나 볼 수 있는 음식은 무엇일까요?",
+      "answers": ["냉면", "칼국수", "짜장면"],
+      "correct": 2
+    },
+    {
+      "name": "인천대교",
+      "en": "Incheon Bridge",
+      "theme": "island",
+      "model": "bridge",
+      "time": "night",
+      "item": "비행기 배지",
+      "fact": "밤바다 위로 이어진 인천대교의 불빛을 따라가 보세요. 송도국제도시와 인천국제공항을 잇는 다리예요.",
+      "question": "송도에서 인천대교를 건너면 어느 공항으로 이어질까요?",
+      "answers": ["인천국제공항", "김포국제공항", "김해국제공항"],
+      "correct": 0
+    }
+  ],
+  "sources": [
+    "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21121615281620822",
+    "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21121415141255311",
+    "https://itour.incheon.go.kr/ssst/ssst/detail.do?cotId=ITD21122816341259711"
+  ]
+}

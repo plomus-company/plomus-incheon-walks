@@ -1,3 +1,100 @@
+// Compressed scenic distances. The playable path and collision coordinates stay local.
+const field6=[{"lat":37.392,"lon":126.639,"name":"송도 센트럴파크","values":[[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,27,24,20,20,20,0,20,20,20,20,27,59,87,79,67,81],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,20,0,6,20,20,20,9,17,20,20,46,39,25,20],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,20,20,20,39,36,20,20,0,0,20,20,19,3],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,20,30,69,94,81,43,20,4,0,20,20,20,20],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,11,21,55,96,139,84,23,2,0,0,20,20,20],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,27,54,115,84,23,20,1,0,0,0,16],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,11,0,20,55,63,39,20,1,0,0,0,1],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14,40,20,3,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,43,20,0,0,0,20,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,40,24,0,0,0,14,0,5,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,75,44,21,1,0,0,19,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,35,64,20,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,24,9,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,7,29,20,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,16,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]]},{"lat":37.475,"lon":126.618,"name":"인천 차이나타운","values":[[0,0,0,0,0,0,0,0,0,0,0,0,3,0,10,10,0,6,0,5,0,0,0,10,0,0,0,0,0,4,20,20,20],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,10,20,13,0,15,0,0,0,0,0,0,0,0,0,0,8,20,14],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,15,20,20,9],[0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,6,11,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[1,0,0,0,0,0,37,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,8,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,0,0,0,0,0,0,0],[0,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,14,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,1,0,0,0,18,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,10,13,20,12,0,10,40,9,0,5,14,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,9,8,0,0,0,6,20,40,40,20,0,0,20,20,0,0,20,20,13,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,10,0,0,0,0,7,37,42,33,20,0,0,7,8,0,0,20,53,28,20,0,0],[0,0,0,0,0,0,0,0,0,2,38,60,0,0,0,0,0,0,6,20,20,20,0,0,1,13,14,0,26,40,43,20,20],[0,0,0,0,0,0,0,0,0,4,24,63,34,0,0,0,0,0,0,0,16,20,20,0,20,20,23,17,29,38,20,20,12],[0,0,0,0,0,0,0,0,0,0,0,8,16,0,0,0,0,0,0,0,20,3,20,0,21,20,23,20,20,20,23,2,1],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,0,3,20,20,18,8,18,18],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,20,20,20,20,20,29],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,20,20,29,61],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,0,0,0,0,0,18,27,40,40,79],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,4,20,56,56,49],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,6,0,0,0,0,0,0,0,0,0,16,24,40,20,20,20],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,20,20,20,20,20],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,12,15,20,20,20],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,0,0,0,0,0,0,14,20,29],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,9,35],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0],[0,0,0,0,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,16,15,15,20,20]]},{"lat":37.414,"lon":126.566,"name":"인천대교","values":[[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0]]}]
+const photos6=[{"name":"South Korea, Incheon, Songdo, the Sharp Central Park Towers.jpg","author":"Vincent van Zeijst","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:South_Korea,_Incheon,_Songdo,_the_Sharp_Central_Park_Towers.jpg","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","place":"송도 센트럴파크","file":"field-0.jpg"},{"name":"Incheon Chinatown.jpg","author":"Riodamascus","license":"CC BY-SA 4.0","url":"https://commons.wikimedia.org/wiki/File:Incheon_Chinatown.jpg","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0/","place":"인천 차이나타운","file":"field-1.jpg"},{"name":"Incheon bridge (1).jpg","author":"Jinho Jung on Flickr","license":"CC BY-SA 2.0","url":"https://commons.wikimedia.org/wiki/File:Incheon_bridge_(1).jpg","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0/","place":"인천대교","file":"field-2.jpg"}]
+const capital6=false
+const L6=(ko,en,ja,zh)=>[ko,en,ja,zh][capital6?li:0]
+const cover6=n=>photos6[n]?.file||('scenery-'+n+'.webp')
+function terrain6(id,isDusk){
+ const rows=field6[id].values,h=rows.flat(),base=Math.min(...h),span=Math.max(...h)-base
+ const tint=night?[0x16283b,0x253651,0x4b5268]:isDusk?[0x513f4e,0x906e6c,0xc69680]:[0x30594c,0x588080,0x93afb2]
+ const at=(u,v)=>{
+   const x=Math.min(31.999,Math.max(0,16+u)),z=Math.min(31.999,Math.max(0,16+v)),i=x|0,j=z|0
+   const a=rows[j],b=rows[j+1],s=x-i,t=z-j
+   return (a[i]*(1-s)+a[i+1]*s)*(1-t)+(b[i]*(1-s)+b[i+1]*s)*t
+ }
+ const N=gl?120:76,M=gl?22:14
+ const land=grid3(N,M,(j,k)=>{
+   const a=j*2*Math.PI/N,s=Math.sin(a),c=-Math.cos(a),f=k/M,r=1+f*14.7
+   const u=s*r,v=c*r,e=at(u,v),dist=54+f*94
+   const rise=(e-base)*Math.min(.081,42/Math.max(1,span))
+   const high=rise+(e>1?2.4:0)
+   const shade=Math.max(.58,Math.min(1.23,.90+(at(u+.55,v)-at(u-.55,v)+at(u,v+.55)-at(u,v-.55))*.0019))
+   return [s*dist,-1.5+Math.min(1,f*7)*high,25+c*dist,tint[Math.min(2,Math.floor(f*3))],shade]
+ },true)
+ land.name='DEM · '+field6[id].name
+ land.userData.terrain6=id
+}
+let inspecting6=false,running6=false,last6=''
+function escape6(t){return String(t).replace(/[&<>"']/g,k=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[k]))}
+function fieldPanel6(course,playing=false){
+ if(inspecting6||running6)return
+ const el=document.createElement('dialog'),q=s=>el.querySelector(s),close=()=>el.close()
+ el.className='field6'
+ el.setAttribute('aria-label','Korea Walks · Field notes')
+ inspecting6=true
+ const route6=capital6?Math.floor(course/3):course
+ const photo=photos6[course]||photos6.find((p,j)=>p&&capital6&&Math.floor(j/3)===route6)
+ const terrain=field6[course]
+ const link=(src,txt)=>'<a target="_blank" rel="noopener noreferrer" href="'+escape6(src)+'">'+escape6(txt)+'</a>'
+ const credit=photo?'<img alt="'+escape6(photo.place)+'" src="./'+photo.file+'"><div class="source6">'+link(photo.url,photo.name)+' · '+escape6(photo.author)+' · '+link(photo.licenseUrl,photo.license)+' · Wikimedia Commons</div>':''
+ el.innerHTML='<div class="heading6"><div><small>KOREA WALKS  /  FIELD NOTES</small><h2>'+escape6(photo?.place||terrain.name)+'</h2></div><button id="close6" aria-label="'+L6('닫기','Close','閉じる','关闭')+'">×</button></div>'+credit+
+ '<div class="data6"><b>'+L6('지형','Relief','地形','地形')+' · '+escape6(terrain.name)+'</b><span>'+terrain.lat.toFixed(3)+'° N　'+terrain.lon.toFixed(3)+'° E</span></div>'+
+ '<div id="relief6"></div><p>'+L6('주변 8 km를 250 m 간격으로 근사한 입체 지형입니다. 높이와 거리는 게임에 맞춰 조절했습니다.','8 km of relief at 250 m intervals. Heights and distances are scaled for play.','周辺8 kmを250 m間隔で近似。高さと距離はゲーム用に調整しています。','周边 8 公里按 250 米间隔采样，高度和距离已调整。')+'</p>'+
+ '<div class="source6">Jonathan de Ferranti · '+link('https://viewfinderpanoramas.org/dem3.html','Viewfinder Panoramas')+' / '+link('https://github.com/jaanga/terrain-de3-96-127','Jaanga')+' · '+link('./credits.txt',L6('전체 출처','Credits','出典','来源'))+'</div>'+
+ (!playing?'<button id="run6">'+L6('이 기기에서 성능 측정 · 10초','Run 10 s test','端末テスト · 10秒','设备测试 · 10 秒')+'</button><p id="stats6">'+escape6(last6||L6('게임 기록은 바뀌지 않으며 결과는 전송하지 않습니다.','Results stay on this screen. Game progress is unchanged.','結果は送信されません。','结果不会上传。'))+'</p>':'')
+ el.onclose=()=>{inspecting6=false;el.remove();dirty=true}
+ document.body.appendChild(el)
+ q('#close6').onclick=close
+ if(!playing)q('#run6').onclick=()=>{close();requestAnimationFrame(()=>bench6(course))}
+ el.showModal()
+ const rows=terrain.values,high=Math.max(...rows.flat()),low=Math.min(...rows.flat())
+ const coord=(x,y)=>[160+(x-y)*4.76,12+(x+y)*1.22+40-(rows[y][x]-low)*40/Math.max(150,high-low)]
+ let svg='<svg viewBox="0 0 320 136" role="img" aria-label="8 km terrain">'
+ for(let y=0;y<32;y+=2)for(let x=0;x<32;x+=2){
+   const v=rows[y][x],l=Math.min(73,Math.max(25,38+(v-low)*26/Math.max(100,high-low)+(v-rows[y+2][x])*.06))
+   const color='hsl('+(v<2?193:158)+' 36% '+l+'%)'
+   svg+='<path fill="'+color+'" stroke="'+color+'" stroke-width=".65" d="M'+coord(x,y)+'L'+coord(x+2,y)+' '+coord(x+2,y+2)+' '+coord(x,y+2)+'Z"/>'
+ }
+ const [cx,cy]=coord(16,16)
+ q('#relief6').innerHTML=svg+'<path stroke="#e6ff98" stroke-width="1.7" d="M'+cx+' '+cy+'v-25"/><circle fill="#e6ff98" cx="'+cx+'" cy="'+(cy-25)+'" r="4"/></svg>'
+}
+function bench6(course){
+ if(running6)return
+ running6=true
+ const panel=document.createElement('div'),stamp=[],started=performance.now()
+ const oldView=capital6?first:firstView
+ const oldRoute=capital6?route:i
+ panel.className='meter6'
+ panel.innerHTML='<span>3D · 10 s</span><button aria-label="Stop">×</button>'
+ document.body.appendChild(panel)
+ if(capital6){clean();makeScene(course);sky.style.background='linear-gradient('+colors[route][0]+','+colors[route][1]+' 62%)';document.body.className='play'}
+ else scene(course)
+ mode='profile';ui.style.display='none';cv.style.visibility='visible'
+ const finish=cancel=>{
+   running6=false;ui.style.display='';panel.remove()
+   if(capital6){first=oldView;home(oldRoute)}else{firstView=oldView;menu(oldRoute)}
+   if(cancel||stamp.length<3)return
+   const times=stamp.slice(1).map((t,i)=>t-stamp[i]).sort((a,b)=>a-b)
+   const fps=(stamp.length-1)*1000/(stamp.at(-1)-stamp[0])
+   last6=(gl?'WebGL 2':'CPU')+' · '+cv.width+' × '+cv.height+' · '+fps.toFixed(1)+' FPS · P95 '+times[Math.floor(times.length*.95)].toFixed(1)+' ms'
+   if(fps<(gl?28:17)&&budget.mode===0){budget.tier=0;budget.cool=100;resize();last6+=L6(' · 해상도를 낮췄습니다',' · Resolution reduced',' · 解像度を調整',' · 已降低分辨率')}
+   fieldPanel6(course)
+ }
+ panel.querySelector('button').onclick=()=>finish(true)
+ function frame(t){
+   if(!running6)return
+   if(document.hidden){finish(true);return}
+   const s=(t-started)*.001
+   if(s>=10){finish(false);return}
+   if(s>=1)stamp.push(t)
+   panel.querySelector('span').textContent=(gl?'WebGL 2':'CPU')+' · '+Math.ceil(10-s)+' s'
+   if(capital6){first=s>=5;elapsed=s;step=s*6;walking=true;pz=end+span*(1-s*.087);px=0;camera();draw()}
+   else{firstView=s>=5;walkPhase=s*6;stepRate=1;render(s,false,false,0,55-s*3.76,true)}
+   requestAnimationFrame(frame)
+ }
+ requestAnimationFrame(frame)
+}
+
 import * as T from 'three'
 // One compressed package. Decode once, then keep the colour tiles shared across routes.
 // Index 0..15 = paving, deck, path, grass, granite, basalt, masonry, timber,
@@ -8,7 +105,7 @@ const mobileView=()=>Math.min(innerWidth,innerHeight)<780
 const surfaceBudgetKey='plomus.quality.v1'
 try{const n=Number(localStorage.getItem(surfaceBudgetKey));if(n===1||n===2){budget.mode=n;budget.tier=n===1?0:2}}catch{}
 function resolutionRatio(gpu,w,h){
- const cap=(gpu?[425000,885000,1730000]:[131000,245000,465000])[budget.tier]
+ const cap=(gpu?[355000,810000,1730000]:[125000,217000,465000])[budget.tier]
  return Math.min(gpu?Math.min(devicePixelRatio,[1,1.5,2][budget.tier]):1,Math.sqrt(cap/(w*h)))
 }
 // Resolution steps have separate downgrade and recovery windows to avoid oscillation.
@@ -17,7 +114,7 @@ function sampleBudget(now,ms){
  if(budget.mode||dt>260||dt<=0||document.hidden)return
  if(budget.cool>0){budget.cool--;return}
  budget.cost=budget.cost*.84+ms*.16
- const high=budget.cost>(gl?22:32)||dt>(gl?46:80),low=budget.cost<(gl?12:15)&&dt<(gl?29:64)
+ const high=budget.cost>(gl?20:26)||dt>(gl?43:74),low=budget.cost<(gl?12:15)&&dt<(gl?29:64)
  budget.slow=high?budget.slow+1:Math.max(0,budget.slow-1)
  budget.fast=low?budget.fast+1:0
  if((budget.slow>=7&&budget.tier>0)||(budget.fast>100&&budget.tier<2)){
@@ -37,7 +134,7 @@ function qualityControl(button,languageIndex=0){
  const paint=()=>{button.textContent=words[0]+' · '+words[1+budget.mode];button.setAttribute?.('aria-label',button.textContent)}
  button.onclick=()=>{
   budget.mode=(budget.mode+1)%3;budget.tier=[1,0,2][budget.mode]
-  budget.fast=budget.slow=budget.last=budget.cool=0
+  budget.cost=budget.fast=budget.slow=budget.last=budget.cool=0
   try{localStorage.setItem(surfaceBudgetKey,String(budget.mode))}catch{}
   resize();dirty=true;paint()
  }
@@ -194,7 +291,7 @@ function mergeAccessories(node){
 const cv=document.querySelector('canvas'),v=(...x)=>new T.Vector3(...x),cam=new T.PerspectiveCamera(51,1,.1,250)
 let gl,ctx,sc,night,dusk,player,coins,legs,arms,clock=0,seed,spin=[],base,acc,grad
 const pi=Math.PI,R=()=>((seed=seed*16807%2147483647)/2147483647),pick=a=>a[Math.floor(R()*a.length)]
-try{if(cv.getContext('webgl2',{alpha:true,antialias:true,preserveDrawingBuffer:true}))gl=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:true,preserveDrawingBuffer:true})}catch{}
+try{if(cv.getContext('webgl2',{alpha:true,antialias:!(mobileView()&&typeof devicePixelRatio!=="undefined"&&devicePixelRatio>=2),preserveDrawingBuffer:true}))gl=new T.WebGLRenderer({canvas:cv,alpha:true,antialias:!(mobileView()&&typeof devicePixelRatio!=="undefined"&&devicePixelRatio>=2),preserveDrawingBuffer:true})}catch{}
 if(!gl)ctx=cv.getContext('2d')
 function resize(){
  const w=innerWidth,h=innerHeight;cam.aspect=w/h
